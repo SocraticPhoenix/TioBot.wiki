@@ -22,5 +22,7 @@ The config directory must contain a `config.json`. The bot also uses this direct
 #### Command Line Commands:
  - `join <network> <room>` joins a room with the given id, and network is any of [STACK_EXCHANGE, STACK_OVERFLOW, STACK_EXCHANGE_META]
  - `autojoin <network> <room>` joins a room with the given id and adds it to the list of auto-joins
+ - `leave <network> <room>` leaves a room with the given id, and network is any of [STACK_EXCHANGE, STACK_OVERFLOW, STACK_EXCHANGE_META]
+ - `autoleave <network> <room>` leaves a room with the given id and removes it from the list of auto-joins
  - `exit` logs out of all rooms and saves data
  - `exit silent` logs out of all rooms and saves data, without sending a "TIOBot logging off!" message to those rooms
